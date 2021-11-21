@@ -19,6 +19,10 @@ https://towardsdatascience.com/perplexity-in-language-models-87a196019a94
 错误的方式：有的同学会把target 当做gpt的context输入模型，常常会导致计算出来的perplexity 偏低。
 
 
+
+
+
+附正确处理方式代码
 ```python
     for step in tqdm(range(math.ceil(len(samples) / batch_size))):
         #  prepare data
